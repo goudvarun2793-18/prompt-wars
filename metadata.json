@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Career OS",
+  "description": "From career confusion to career clarity: an AI-powered career companion guiding students from Class 10 stream selection through roadmaps, skills, projects, hackathons, and first internships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
